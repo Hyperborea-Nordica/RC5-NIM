@@ -1,0 +1,8 @@
+Это тестовый файл для проверки работы RC5 утилиты.
+В нем содержится текст на русском и английском языке.
+Hello, World! Привет, Мир!
+1234567890
+Test encryption and decryption.
+Testing padding for files not multiple of 8 bytes.
+
+
